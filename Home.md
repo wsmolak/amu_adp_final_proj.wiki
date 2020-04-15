@@ -4,12 +4,12 @@ Example datasets:
 
 * [Dane lotnicze](https://www.radarbox.com/statistics/total)
 * [Euromomo](http://euromomo.eu/)
-* [Eurostat DB] (https://ec.europa.eu/eurostat/data/database)
-* [Hospital beds - Eurostat] (https://ec.europa.eu/eurostat/databrowser/view/tps00168/default/table?lang=en)
-* [Acute care beds - Eurostat] (https://ec.europa.eu/eurostat/databrowser/view/tps00046/default/table?lang=en)
-* [Population density - World Bank] (https://data.worldbank.org/indicator/en.pop.dnst)
-* [Covid-19 datasets HumData] (https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases)
-* [Covid-19 datasets Kaggle] (https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
+* [Eurostat DB](https://ec.europa.eu/eurostat/data/database)
+* [Hospital beds - Eurostat](https://ec.europa.eu/eurostat/databrowser/view/tps00168/default/table?lang=en)
+* [Acute care beds - Eurostat](https://ec.europa.eu/eurostat/databrowser/view/tps00046/default/table?lang=en)
+* [Population density - World Bank](https://data.worldbank.org/indicator/en.pop.dnst)
+* [Covid-19 datasets HumData](https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases)
+* [Covid-19 datasets Kaggle](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
 
 How to export Google Maps popularity data:
 
