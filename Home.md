@@ -11,6 +11,7 @@ Example datasets:
 * [Covid-19 datasets HumData](https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases)
 * [Covid-19 datasets Kaggle](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
 * [Instrukcja pakietu Eurostat w R](https://journal.r-project.org/archive/2017/RJ-2017-019/RJ-2017-019.pdf)
+* [Tutorial pakietu Eurostat w R](https://mran.microsoft.com/snapshot/2015-11-17/web/packages/eurostat/vignettes/eurostat_tutorial.html)
 
 How to export Google Maps popularity data:
 
