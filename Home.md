@@ -13,6 +13,7 @@ Example datasets:
 * [Instrukcja pakietu Eurostat w R](https://journal.r-project.org/archive/2017/RJ-2017-019/RJ-2017-019.pdf)
 * [Tutorial pakietu Eurostat w R](https://mran.microsoft.com/snapshot/2015-11-17/web/packages/eurostat/vignettes/eurostat_tutorial.html)
 * [Statystyki dotyczące ludności na poziomie regionalnym](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_statistics_at_regional_level/pl&oldid=268852)
+* [Świetny artykuł o przetwarzaniu danych Eurostat](https://blog.prokulski.science/index.php/2017/10/09/kto-pracuje-najbardziej-efektywnie-w-europie/)
 
 How to export Google Maps popularity data:
 
