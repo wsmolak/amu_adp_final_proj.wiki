@@ -10,10 +10,11 @@ Example datasets:
 * [Population density - World Bank](https://data.worldbank.org/indicator/en.pop.dnst)
 * [Covid-19 datasets HumData](https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases)
 * [Covid-19 datasets Kaggle](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
-* [Instrukcja pakietu Eurostat w R](https://journal.r-project.org/archive/2017/RJ-2017-019/RJ-2017-019.pdf)
+* [Instrukcja pakietu Eurostat w R](https://github.com/rOpenGov/eurostat/blob/master/vignettes/eurostat_tutorial.md)
 * [Tutorial pakietu Eurostat w R](https://mran.microsoft.com/snapshot/2015-11-17/web/packages/eurostat/vignettes/eurostat_tutorial.html)
 * [Statystyki dotyczące ludności na poziomie regionalnym](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_statistics_at_regional_level/pl&oldid=268852)
 * [Świetny artykuł o przetwarzaniu danych Eurostat](https://blog.prokulski.science/index.php/2017/10/09/kto-pracuje-najbardziej-efektywnie-w-europie/)
+* [R Eurostat cheat sheet](https://github.com/rstudio/cheatsheets/raw/master/eurostat.pdf)
 
 How to export Google Maps popularity data:
 
