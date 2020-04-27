@@ -18,5 +18,6 @@ Example datasets:
 * [R Eurostat cheat sheet](https://github.com/rstudio/cheatsheets/raw/master/eurostat.pdf)
 * [Mapy w ggplot na podstawie danych Eurostat](https://rstudio-pubs-static.s3.amazonaws.com/210495_a135718dda984805ada63d61bff87800.html)
 * [Mapy Google w R](https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.r-graph-gallery.com/324-map-background-with-the-ggmap-library.html&ved=2ahUKEwjq1q3sroPpAhWCHHcKHcDiA40QFjACegQIARAB&usg=AOvVaw1DJFSKLfZD89ijWaILgodV&cshid=1587810513531)
+* [Biblioteka do konwertowania kodowań nazw państw w systemie ISO-3166](https://cran.r-project.org/web/packages/countrycode/countrycode.pdf)
 
 [How to export Google Maps popularity data:](https://towardsdatascience.com/mapping-the-most-popular-places-in-the-city-1cd0737e7023)
