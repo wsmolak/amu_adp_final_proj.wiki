@@ -22,4 +22,4 @@ Porównanie liczby wypadków/ofiar wypadków komunikacyjnych w Europie i w Polsc
 # Założenia organizacyjne
 * zgrubne tickety
 * commit z numerem ticketa
-* nie commitujemy do mastert -> pull request
+* nie commitujemy do mastera -> pull request
